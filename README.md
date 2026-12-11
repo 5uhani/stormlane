@@ -8,8 +8,6 @@ recommends the safest route.
 
 ![Desktop: risk-coloured routes, weather field, wind flow, checkpoint log and forecast timeline](docs/screenshot-desktop.png)
 
-> Screenshots were taken offline in demo mode, so the dark basemap tiles are
-> missing. In live mode the field and routes sit over a CARTO Dark Matter map.
 
 ## What's in the UI
 
